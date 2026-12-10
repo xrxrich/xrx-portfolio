@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="XRX-SCRIPTS — RICH, FiveM server developer. Custom scripts, server optimization, and immersive roleplay systems.">
+  <title>XRX-SCRIPTS — FiveM Server Developer</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #BOOT PRELOADER
+  -->
+  <div class="boot" data-boot>
+    <div class="boot-inner">
+      <span class="boot-logo">XRX<span class="brand-dot">.</span>SCRIPTS</span>
+      <div class="boot-bar"><span data-boot-bar></span></div>
+      <p class="boot-status" data-boot-status>Initializing systems…</p>
+    </div>
+  </div>
+  <noscript><style>[data-boot]{display:none!important;}</style></noscript>
+  <script>window.setTimeout(function () { var b = document.querySelector("[data-boot]"); if (b) b.classList.add("is-done"); }, 4200);</script>
+
+  <!--
+    - #SCROLL PROGRESS
+  -->
+  <div class="scroll-progress" data-scroll-progress></div>
+
+  <!--
+    - #CURSOR GLOW
+  -->
+  <div class="cursor-glow" data-cursor-glow aria-hidden="true"></div>
+
+  <!--
+    - #HEADER
+  -->
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+
+      <nav class="site-nav" data-nav aria-label="Primary">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+
+        <a class="btn btn-primary btn-sm header-cta" href="https://discord.gg/JPTUPg9N9z" target="_blank" rel="noopener">
+          <ion-icon name="logo-discord"></ion-icon>
+          <span>Hire me</span>
+        </a>
+
+        <button class="nav-toggle" data-nav-toggle aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!--
+      - #HERO
+    -->
+
+    <section class="hero" id="home">
+
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+
+      <div class="container hero-inner">
+
+        <div class="hero-copy" data-reveal>
+
+          <span class="badge">
+            <span class="badge-dot"></span>
+            Available for new projects
+          </span>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text" data-scramble="RICH">RICH</span> —<br>
+            FiveM Server Developer
+          </h1>
+
+          <p class="hero-sub">
+            I design and build custom scripts, optimized systems, and immersive gameplay
+            experiences for serious FiveM roleplay communities.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work" data-magnetic>
+              <ion-icon name="grid-outline"></ion-icon>
+              <span>View my work</span>
+            </a>
+
+            <a class="btn btn-outline" href="#contact" data-magnetic>
+              <ion-icon name="mail-outline"></ion-icon>
+              <span>Hire me</span>
+            </a>
+          </div>
+
+          <ul class="hero-stats">
+            <li>
+              <strong><span data-count="9">0</span></strong>
+              <span>Servers handled</span>
+            </li>
+            <li>
+              <strong><span data-count="6">0</span></strong>
+              <span>Featured projects</span>
+            </li>
+            <li>
+              <strong>24/7</strong>
+              <span>Support &amp; maintenance</span>
+            </li>
+          </ul>
+
+        </div>
+
+        <div class="hero-visual" data-reveal>
+
+          <article class="hero-card" data-tilt>
+
+            <div class="hero-card-top">
+              <figure class="hero-avatar">
+                <img src="./assets/images/my-avatar.png" alt="RICH" width="140" height="140">
+              </figure>
+
+              <div class="hero-card-id">
+                <strong>RICH</strong>
+                <span>@xrxscripts · FiveM Developer</span>
+              </div>
+
+              <span class="status-pill">online</span>
+            </div>
+
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span></span><span></span><span></span>
+                <em>lua · xrx-scripts</em>
+              </div>
+
+              <div class="terminal-body">
+                <pre class="terminal-code"><code data-typing>local xrx = { framework = 'esx', optimized = true }
+
+function xrx.boot()
+  print('^2[XRX-SCRIPTS] systems online')
+end
+
+xrx.boot()</code></pre>
+                <p class="terminal-output" data-terminal-output>[XRX-SCRIPTS] systems online</p>
+              </div>
+            </div>
+
+            <ul class="hero-card-meta">
+              <li><ion-icon name="flash-outline"></ion-icon> Optimized</li>
+              <li><ion-icon name="code-slash-outline"></ion-icon> Clean code</li>
+              <li><ion-icon name="shield-checkmark-outline"></ion-icon> Exploit-safe</li>
+            </ul>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!--
+      - #MARQUEE
+    -->
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Lua</span><span>·</span>
+          <span>ESX</span><span>·</span>
+          <span>QBCore</span><span>·</span>
+          <span>Qbox</span><span>·</span>
+          <span>ox_lib</span><span>·</span>
+          <span>ox_target</span><span>·</span>
+          <span>ox_inventory</span><span>·</span>
+          <span>oxmysql</span><span>·</span>
+          <span>NUI</span><span>·</span>
+          <span>JavaScript</span><span>·</span>
+          <span>MySQL</span><span>·</span>
+          <span>FiveM</span><span>·</span>
+        </div>
+
+        <div class="marquee-group">
+          <span>Lua</span><span>·</span>
+          <span>ESX</span><span>·</span>
+          <span>QBCore</span><span>·</span>
+          <span>Qbox</span><span>·</span>
+          <span>ox_lib</span><span>·</span>
+          <span>ox_target</span><span>·</span>
+          <span>ox_inventory</span><span>·</span>
+          <span>oxmysql</span><span>·</span>
+          <span>NUI</span><span>·</span>
+          <span>JavaScript</span><span>·</span>
+          <span>MySQL</span><span>·</span>
+          <span>FiveM</span><span>·</span>
+        </div>
+      </div>
+    </div>
+
+    <!--
+      - #ABOUT
+    -->
+
+    <section class="section" id="about">
+      <div class="container">
+
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">01 — About</span>
+          <h2 class="section-title">Building servers that feel <span class="gradient-text">alive</span></h2>
+        </header>
+
+        <div class="about-grid">
+
+          <div class="about-copy" data-reveal>
+            <p>
+              FiveM server developer with experience in creating custom scripts, optimized systems,
+              and immersive gameplay experiences. I specialize in building unique servers tailored
+              to community needs.
+            </p>
+
+            <p>
+              I am constantly improving my skills, keeping up with the latest FiveM developments,
+              and ensuring that every project meets modern standards. Whether it’s scripting from
+              scratch or redesigning existing resources, I focus on clean code, reliability, and
+              innovation.
+            </p>
+
+            <p>
+              My goal is to deliver high-quality, efficient, and user-friendly solutions that
+              elevate the overall player experience.
+            </p>
+          </div>
+
+          <aside class="info-card" data-reveal>
+            <h3 class="info-card-title">Reach me</h3>
+
+            <ul class="info-list">
+
+              <li>
+                <span class="icon-box"><ion-icon name="mail-outline"></ion-icon></span>
+                <div class="info-body">
+                  <p class="info-label">Email</p>
+                  <a href="mailto:raichangxing@gmail.com">raichangxing@gmail.com</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="raichangxing@gmail.com" aria-label="Copy email address">
+                  <ion-icon name="copy-outline"></ion-icon>
+                </button>
+              </li>
+
+              <li>
+                <span class="icon-box"><ion-icon name="logo-discord"></ion-icon></span>
+                <div class="info-body">
+                  <p class="info-label">Discord</p>
+                  <a href="Discord:rich5580">rich5580</a>
+                </div>
+                <button class="copy-btn" type="button" data-copy="rich5580" aria-label="Copy Discord username">
+                  <ion-icon name="copy-outline"></ion-icon>
+                </button>
+              </li>
+
+              <li>
+                <span class="icon-box"><ion-icon name="location-outline"></ion-icon></span>
+                <div class="info-body">
+                  <p class="info-label">Location</p>
+                  <address>Philippines</address>
+                </div>
+              </li>
+
+            </ul>
+
+            <div class="info-socials">
+              <a href="https://www.youtube.com/@xrxscripts" aria-label="YouTube" target="_blank" rel="noopener">
+                <ion-icon name="logo-youtube"></ion-icon>
+              </a>
+              <a href="https://xrx-script.tebex.io" aria-label="Tebex store" target="_blank" rel="noopener">
+                <ion-icon name="storefront-outline"></ion-icon>
+              </a>
+              <a href="https://discord.gg/JPTUPg9N9z" aria-label="Discord" target="_blank" rel="noopener">
+                <ion-icon name="logo-discord"></ion-icon>
+              </a>
+              <a href="https://github.com/xrxrich" aria-label="GitHub" target="_blank" rel="noopener">
+                <ion-icon name="logo-github"></ion-icon>
+              </a>
+            </div>
+          </aside>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+      - #SERVICES
+    -->
+
+    <section class="section" id="services">
+      <div class="container">
+
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">02 — Services</span>
+          <h2 class="section-title">What I do</h2>
+        </header>
+
+        <div class="bento">
+
+          <article class="bento-card bento-wide" data-reveal>
+            <span class="icon-box icon-box-lg"><ion-icon name="code-slash-outline"></ion-icon></span>
+            <h3 class="bento-title">Custom FiveM Scripts</h3>
+            <p class="bento-text">Unique and optimized scripts built for your server’s exact needs.</p>
+            <ul class="tag-list">
+              <li>Lua</li><li>ox_lib</li><li>NUI</li>
+            </ul>
+          </article>
+
+          <article class="bento-card" data-reveal>
+            <span class="icon-box icon-box-lg"><ion-icon name="speedometer-outline"></ion-icon></span>
+            <h3 class="bento-title">Optimizing Performance</h3>
+            <p class="bento-text">Improve performance for smooth, stable, and lag-free gameplay.</p>
+          </article>
+
+          <article class="bento-card" data-reveal>
+            <span class="icon-box icon-box-lg"><ion-icon name="construct-outline"></ion-icon></span>
+            <h3 class="bento-title">Server Maintenance</h3>
+            <p class="bento-text">Regular updates, monitoring, and performance checks to keep things running.</p>
+          </article>
+
+          <article class="bento-card bento-wide" data-reveal>
+            <span class="icon-box icon-box-lg"><ion-icon name="bug-outline"></ion-icon></span>
+            <h3 class="bento-title">Fixing Major Bugs</h3>
+            <p class="bento-text">Troubleshoot and solve major script and system errors for better performance.</p>
+            <ul class="tag-list">
+              <li>Debugging</li><li>Exploit fixes</li><li>Security</li>
+            </ul>
+          </article>
+
+        </div>
+
+        <div class="skills-block" data-reveal>
+          <h3 class="block-title">Technical skills</h3>
+
+          <ul class="skills-list">
+
+            <li class="skills-item">
+              <div class="skills-item-head">
+                <h4 class="skills-name">Lua Scripting</h4>
+                <span class="skills-value">90%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w: 90%;"></div></div>
+            </li>
+
+            <li class="skills-item">
+              <div class="skills-item-head">
+                <h4 class="skills-name">Custom Script</h4>
+                <span class="skills-value">95%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w: 95%;"></div></div>
+            </li>
+
+            <li class="skills-item">
+              <div class="skills-item-head">
+                <h4 class="skills-name">Server Management</h4>
+                <span class="skills-value">80%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w: 80%;"></div></div>
+            </li>
+
+            <li class="skills-item">
+              <div class="skills-item-head">
+                <h4 class="skills-name">ESX Framework</h4>
+                <span class="skills-value">90%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w: 90%;"></div></div>
+            </li>
+
+            <li class="skills-item">
+              <div class="skills-item-head">
+                <h4 class="skills-name">QBCore Framework</h4>
+                <span class="skills-value">60%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w: 60%;"></div></div>
+            </li>
+
+            <li class="skills-item">
+              <div class="skills-item-head">
+                <h4 class="skills-name">Qbox Framework</h4>
+                <span class="skills-value">60%</span>
+              </div>
+              <div class="skill-track"><div class="skill-fill" style="--w: 60%;"></div></div>
+            </li>
+
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+      - #WORK
+    -->
+
+    <section class="section" id="work">
+      <div class="container">
+
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">03 — Work</span>
+          <h2 class="section-title">Selected projects</h2>
+        </header>
+
+        <ul class="filter-list" data-reveal>
+          <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+          <li class="filter-item"><button data-filter-btn>XRX SCRIPTS</button></li>
+          <li class="filter-item"><button data-filter-btn>Downtown Qc</button></li>
+          <li class="filter-item"><button data-filter-btn>Asera City</button></li>
+          <li class="filter-item"><button data-filter-btn>Last Haven Rp</button></li>
+          <li class="filter-item"><button data-filter-btn>Manila Vice Rp</button></li>
+          <li class="filter-item"><button data-filter-btn>Notorious City</button></li>
+        </ul>
+
+        <div class="filter-select-box" data-reveal>
+          <button class="filter-select" data-select>
+            <span class="select-value" data-select-value>Select category</span>
+            <span class="select-icon"><ion-icon name="chevron-down"></ion-icon></span>
+          </button>
+
+          <ul class="select-list">
+            <li class="select-item"><button data-select-item>All</button></li>
+            <li class="select-item"><button data-select-item>XRX SCRIPTS</button></li>
+            <li class="select-item"><button data-select-item>Downtown Qc</button></li>
+            <li class="select-item"><button data-select-item>Asera City</button></li>
+            <li class="select-item"><button data-select-item>Last Haven Rp</button></li>
+            <li class="select-item"><button data-select-item>Manila Vice Rp</button></li>
+            <li class="select-item"><button data-select-item>Notorious City</button></li>
+          </ul>
+        </div>
+
+        <ul class="project-grid">
+
+          <li class="project-card" data-filter-item data-category="xrx scripts" data-project-title="XRX SCRIPTS" data-project-category="Store" data-project-image="./assets/images/project-1.jpg" data-project-modal-image="./assets/images/project-1.jpg" data-project-alt="Store" data-project-description="Official XRX-SCRIPTS store — browse and purchase the scripts and packs I build. Store link: https://xrx-script.tebex.io">
+            <a href="#" data-project-open>
+              <figure class="project-media">
+                <span class="project-view"><ion-icon name="eye-outline"></ion-icon></span>
+                <img src="./assets/images/project-1.jpg" alt="Store" loading="lazy">
+              </figure>
+              <div class="project-info">
+                <h3 class="project-title">XRX SCRIPTS</h3>
+              </div>
+            </a>
+          </li>
+
+          <li class="project-card" data-filter-item data-category="downtown qc" data-project-title="Downtown Qc" data-project-category="Serious Roleplay" data-project-image="./assets/images/project-2.jpg" data-project-modal-image="./assets/images/project-2.jpg" data-project-alt="Downtown Qc" data-project-description="Project overview for Downtown Qc. Replace this with what makes this server unique, what systems you delivered, and any highlights.">
+            <a href="#" data-project-open>
+              <figure class="project-media">
+                <span class="project-view"><ion-icon name="eye-outline"></ion-icon></span>
+                <img src="./assets/images/project-2.jpg" alt="Downtown Qc" loading="lazy">
+              </figure>
+              <div class="project-info">
+                <h3 class="project-title">Downtown Qc</h3>
+              </div>
+            </a>
+          </li>
+
+          <li class="project-card" data-filter-item data-category="asera city" data-project-title="Asera City" data-project-category="Serious Roleplay" data-project-image="./assets/images/project-3.jpg" data-project-modal-image="./assets/images/project-3.jpg" data-project-alt="Asera City" data-project-description="Project overview for Asera City. Replace this with a short description and the main features you implemented.">
+            <a href="#" data-project-open>
+              <figure class="project-media">
+                <span class="project-view"><ion-icon name="eye-outline"></ion-icon></span>
+                <img src="./assets/images/project-3.jpg" alt="Asera City" loading="lazy">
+              </figure>
+              <div class="project-info">
+                <h3 class="project-title">Asera City</h3>
+              </div>
+            </a>
+          </li>
+
+          <li class="project-card" data-filter-item data-category="last haven rp" data-project-title="Last Haven Rp" data-project-category="Serious Roleplay" data-project-image="./assets/images/project-4.jpg" data-project-modal-image="./assets/images/project-4.jpg" data-project-alt="Last Haven Rp" data-project-description="Project overview for Last Haven Rp. Replace this text with your description, systems, and any performance improvements.">
+            <a href="#" data-project-open>
+              <figure class="project-media">
+                <span class="project-view"><ion-icon name="eye-outline"></ion-icon></span>
+                <img src="./assets/images/project-4.jpg" alt="Last Haven Rp" loading="lazy">
+              </figure>
+              <div class="project-info">
+                <h3 class="project-title">Last Haven Rp</h3>
+              </div>
+            </a>
+          </li>
+
+          <li class="project-card" data-filter-item data-category="manila vice rp" data-project-title="Manila Vice Rp" data-project-category="Serious Roleplay" data-project-image="./assets/images/project-5.jpg" data-project-modal-image="./assets/images/project-5.jpg" data-project-alt="Manila Vice Rp" data-project-description="Project overview for Manila Vice Rp. Replace this with a short description of what you delivered and key features.">
+            <a href="#" data-project-open>
+              <figure class="project-media">
+                <span class="project-view"><ion-icon name="eye-outline"></ion-icon></span>
+                <img src="./assets/images/project-5.jpg" alt="Manila Vice Rp" loading="lazy">
+              </figure>
+              <div class="project-info">
+                <h3 class="project-title">Manila Vice Rp</h3>
+              </div>
+            </a>
+          </li>
+
+          <li class="project-card" data-filter-item data-category="notorious city" data-project-title="Notorious City" data-project-category="Semi-Serious Roleplay" data-project-image="./assets/images/project-6.jpg" data-project-modal-image="./assets/images/project-6.jpg" data-project-alt="Notorious City" data-project-description="Project overview for Notorious City. Replace this with your description, features, and role.">
+            <a href="#" data-project-open>
+              <figure class="project-media">
+                <span class="project-view"><ion-icon name="eye-outline"></ion-icon></span>
+                <img src="./assets/images/project-6.jpg" alt="Notorious City" loading="lazy">
+              </figure>
+              <div class="project-info">
+                <h3 class="project-title">Notorious City</h3>
+              </div>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+    </section>
+
+    <!--
+      - #EXPERIENCE
+    -->
+
+    <section class="section" id="experience">
+      <div class="container">
+
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">04 — Experience</span>
+          <h2 class="section-title">Servers I've handled</h2>
+        </header>
+
+        <ol class="timeline">
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2026 — Present</span>
+            <h3 class="timeline-title">Downtown QC — Main Developer</h3>
+            <p class="timeline-text">
+              Leading full server development, focusing on advanced systems, optimization, and
+              immersive roleplay features. Responsible for core framework design, UI/UX
+              improvements, and maintaining high server performance and stability.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2025 — 2026</span>
+            <h3 class="timeline-title">Fantasma City — Assistant Developer</h3>
+            <p class="timeline-text">
+              Assisted in developing and maintaining server systems, fixing bugs, and enhancing
+              gameplay mechanics. Collaborated closely with the main developer to improve
+              performance and player experience.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-title">Asera Rp — Main Developer</h3>
+            <p class="timeline-text">
+              Built and managed custom scripts, including economy, jobs, and illegal activities.
+              Focused on creating a balanced and engaging roleplay environment with stable server
+              performance.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-title">Last Haven Rp — Main Developer</h3>
+            <p class="timeline-text">
+              Developed unique server features and optimized existing systems. Handled server
+              security, performance tuning, and regular updates to ensure a smooth player
+              experience.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-title">Bakbakan — Main Developer</h3>
+            <p class="timeline-text">
+              Focused on combat-based gameplay systems, weapon balancing, and event scripting.
+              Delivered fast-paced and optimized mechanics for competitive player engagement.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-title">Notorious City — Main Developer</h3>
+            <p class="timeline-text">
+              Designed and implemented custom roleplay systems, including gangs, businesses, and
+              progression mechanics. Ensured stability and scalability of server infrastructure.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-title">Manila Vice Rp — Main Developer</h3>
+            <p class="timeline-text">
+              Created immersive city-based roleplay features with a focus on realism and player
+              interaction. Managed scripting, bug fixing, and server optimization.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2024 — 2025</span>
+            <h3 class="timeline-title">Labyrinth City — Main Developer</h3>
+            <p class="timeline-text">
+              Developed complex systems and custom scripts, emphasizing unique gameplay
+              experiences. Maintained server performance and introduced innovative roleplay
+              mechanics.
+            </p>
+          </li>
+
+          <li class="timeline-item" data-reveal>
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">2023 — 2024</span>
+            <h3 class="timeline-title">Kalidad City — Assistant Developer</h3>
+            <p class="timeline-text">
+              Supported development by fixing bugs, editing scripts, and assisting with server
+              setup. Gained experience in scripting, optimization, and teamwork within a
+              development environment.
+            </p>
+          </li>
+
+        </ol>
+
+      </div>
+    </section>
+
+    <!--
+      - #PRICING
+    -->
+
+    <section class="section" id="pricing">
+      <div class="container">
+
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">05 — Pricing</span>
+          <h2 class="section-title">Pricing plans</h2>
+        </header>
+
+        <ul class="filter-list" data-reveal>
+          <li class="filter-item"><button class="active" data-package-filter-btn>Plans</button></li>
+          <li class="filter-item"><button data-package-filter-btn>Server Packs</button></li>
+          <li class="filter-item"><button data-package-filter-btn>Other Services</button></li>
+        </ul>
+
+        <div class="filter-select-box" data-reveal>
+          <button class="filter-select" data-package-select>
+            <span class="select-value" data-package-select-value>Plans</span>
+            <span class="select-icon"><ion-icon name="chevron-down"></ion-icon></span>
+          </button>
+
+          <ul class="select-list">
+            <li class="select-item"><button data-package-select-item>Plans</button></li>
+            <li class="select-item"><button data-package-select-item>Server Packs</button></li>
+            <li class="select-item"><button data-package-select-item>Other Services</button></li>
+          </ul>
+        </div>
+
+        <div class="package-group active" data-package-group data-package-category="plans">
+          <ul class="package-grid">
+
+            <li class="price-card">
+              <div class="price-card-head">
+                <h3 class="price-card-title">Basic Setup Plan</h3>
+              </div>
+
+              <p class="price-card-subtitle">Perfect for small communities, with simple systems focused on fun, stability, and easy setup.</p>
+
+              <div class="price-card-cost">
+                <p class="price-card-label">Initial hiring fee</p>
+                <p class="price-card-amount">₱5,000</p>
+                <p class="price-card-monthly">₱3,000 /month</p>
+              </div>
+
+              <ul class="price-card-features">
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Full Resources/Scripts Configuration</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Server Configuration</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Resources/Assets Installation</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Minor &amp; Major Script Bug/Exploit Fixes</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Full Managed Server</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Live Chat Support thru Discord</span></li>
+              </ul>
+
+              <div class="price-card-note">Excludes major custom script creations</div>
+            </li>
+
+            <li class="price-card price-card--featured">
+              <div class="price-card-head">
+                <h3 class="price-card-title">Premium Setup Plan</h3>
+                <span class="price-badge">POPULAR</span>
+              </div>
+
+              <p class="price-card-subtitle">Perfect for serious RP communities, offering a complete suite of scripts, custom features, and expert server optimization.</p>
+
+              <div class="price-card-cost">
+                <p class="price-card-label">Initial hiring fee</p>
+                <p class="price-card-amount">₱10,000</p>
+                <p class="price-card-monthly">₱5,000 /month</p>
+              </div>
+
+              <ul class="price-card-features">
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Unique scripts development</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Full Resources/Scripts Configuration</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Server Configuration</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Resources/Assets Installation</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Minor &amp; Major Script Bug/Exploit Fixes</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Custom Script Creations Included</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Full Script Optimize</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Full Managed Server (24/7 Support)</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Live Chat Support thru Discord (24/7 Support)</span></li>
+              </ul>
+
+              <div class="price-card-note">Best for servers that want 24/7 developer support.</div>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="package-group" data-package-group data-package-category="server packs">
+          <ul class="package-grid">
+
+            <li class="price-card">
+              <div class="price-card-head">
+                <h3 class="price-card-title">SSRP Server Pack</h3>
+              </div>
+
+              <p class="price-card-subtitle">A complete roleplay solution built for stability, progression, and immersive gameplay — ideal for both casual and dedicated players.</p>
+
+              <div class="price-card-cost">
+                <p class="price-card-label">Starting at</p>
+                <p class="price-card-amount">₱5,000</p>
+                <p class="price-card-monthly">One-time fee</p>
+              </div>
+
+              <ul class="price-card-features">
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Latest ESX Core (Optimized &amp; Customized)</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Latest OX (ox_lib, ox_target, ox_inventory)</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Robbery System</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Whitelisted Jobs System</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Sidejobs System</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Open Source Scripts</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Database Configuration</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>5 Days Free Support (Bug Fixes &amp; Security Updates)</span></li>
+              </ul>
+
+              <div class="price-card-note">Custom modifications require additional support</div>
+            </li>
+
+            <li class="price-card price-card--featured">
+              <div class="price-card-head">
+                <h3 class="price-card-title">SRP Server Pack</h3>
+                <span class="price-badge">POPULAR</span>
+              </div>
+
+              <p class="price-card-subtitle">Designed for serious roleplayers, this pack offers deep realism, custom-built systems, and a fully immersive environment.</p>
+
+              <div class="price-card-cost">
+                <p class="price-card-label">Starting at</p>
+                <p class="price-card-amount">₱10,000</p>
+                <p class="price-card-monthly">One-time fee</p>
+              </div>
+
+              <ul class="price-card-features">
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Latest Framework (Optimized &amp; Customized)</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Latest Scripts</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Advanced Realistic Robbery Systems</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Whitelisted Jobs with In-Depth Roleplay Features</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Integrated Side Jobs System (All-in-One Resource)</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Fully Open Source &amp; Easily Customizable Scripts</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Pre-configured Database &amp; Server Setup</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>7 Days Free Support (Bug Fixes &amp; Security Updates)</span></li>
+              </ul>
+
+              <div class="price-card-note">Custom modifications require additional support</div>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="package-group" data-package-group data-package-category="other services">
+          <ul class="package-grid">
+
+            <li class="price-card">
+              <div class="price-card-head">
+                <h3 class="price-card-title">Custom Script</h3>
+              </div>
+
+              <p class="price-card-subtitle">Unique script development for your server.</p>
+
+              <div class="price-card-cost">
+                <p class="price-card-label">Starting at</p>
+                <p class="price-card-amount">₱1,500</p>
+                <p class="price-card-monthly">One-time fee</p>
+              </div>
+
+              <ul class="price-card-features">
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Fully Custom Script</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Optimized Performance</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Open Source Code Included</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Bug Fix Warranty (7 Days)</span></li>
+              </ul>
+
+              <div class="price-card-note">Pricing depends on complexity.</div>
+            </li>
+
+            <li class="price-card">
+              <div class="price-card-head">
+                <h3 class="price-card-title">Clothing Pack</h3>
+              </div>
+
+              <p class="price-card-subtitle">A ready-to-drop clothing pack for your server.</p>
+
+              <div class="price-card-cost">
+                <p class="price-card-label">Starting at</p>
+                <p class="price-card-amount">₱2,000</p>
+                <p class="price-card-monthly">One-time fee</p>
+              </div>
+
+              <ul class="price-card-features">
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>Optimized Cloth Pack</span></li>
+                <li><span class="price-check"><ion-icon name="checkmark"></ion-icon></span><span>500+ Clothing Items</span></li>
+              </ul>
+
+              <div class="price-card-note">Includes installation and configuration.</div>
+            </li>
+
+          </ul>
+        </div>
+
+        <div class="notes" data-reveal>
+          <h3 class="notes-title">Important notes</h3>
+          <p class="notes-subtitle">Please read these before opening a ticket or sending payment.</p>
+
+          <div class="notes-grid">
+
+            <div class="note-card">
+              <div class="note-head">
+                <h4 class="note-title">General</h4>
+                <span class="note-badge">READ FIRST</span>
+              </div>
+              <ul class="note-list">
+                <li><span class="note-dot"></span><span>Please review the Terms &amp; Agreement in the “Store Terms” channel on our Discord server before purchasing.</span></li>
+              </ul>
+            </div>
+
+            <div class="note-card">
+              <div class="note-head">
+                <h4 class="note-title">Basic Setup Plan</h4>
+                <span class="note-badge">Schedule</span>
+              </div>
+              <ul class="note-list">
+                <li><span class="note-dot"></span><span>Weekday Availability: Mon &amp; Wed: 6PM until 9PM | Tue &amp; Fri: 8AM until 9PM | Thu: 4PM until 9PM.</span></li>
+                <li><span class="note-dot"></span><span>Weekend Availability: Sat &amp; Sun: 12PM until 12AM.</span></li>
+              </ul>
+            </div>
+
+            <div class="note-card">
+              <div class="note-head">
+                <h4 class="note-title">Premium Setup Plan</h4>
+                <span class="note-badge">Schedule</span>
+              </div>
+              <ul class="note-list">
+                <li><span class="note-dot"></span><span>Weekday Availability: Mon &amp; Wed: 6PM onwards | Tue &amp; Fri: 7AM onwards | Thu: 4PM onwards.</span></li>
+                <li><span class="note-dot"></span><span>Weekend Availability: Open Schedule (Available Throughout the Day).</span></li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!--
+      - #CONTACT
+    -->
+
+    <section class="section" id="contact">
+      <div class="container">
+
+        <header class="section-head" data-reveal>
+          <span class="eyebrow">06 — Contact</span>
+          <h2 class="section-title">Let's build something</h2>
+        </header>
+
+        <div class="contact-grid">
+
+          <div class="contact-form-wrap" data-reveal>
+            <form action="#" class="form" data-form>
+
+              <div class="input-wrapper">
+                <input type="text" name="Fullname" class="form-input" placeholder="Full name" required data-form-input>
+                <input type="email" name="Email" class="form-input" placeholder="Email address" required data-form-input>
+                <input type="text" name="Discord" class="form-input" placeholder="Discord name or ID" required data-form-input>
+              </div>
+
+              <textarea name="message" class="form-input" placeholder="Tell me about your project" required data-form-input></textarea>
+
+              <button class="form-btn" type="submit" disabled data-form-btn>
+                <ion-icon name="paper-plane"></ion-icon>
+                <span>Send message</span>
+              </button>
+
+            </form>
+          </div>
+
+          <aside class="discord-card" data-reveal>
+            <span class="icon-box icon-box-lg"><ion-icon name="logo-discord"></ion-icon></span>
+            <h3 class="discord-title">Join XRX Scripts Discord</h3>
+            <p class="discord-subtitle">Connect with us for fast support, updates, and to review store terms before making a purchase.</p>
+
+            <ul class="discord-list">
+              <li><span class="note-dot"></span><span>Open support tickets and track progress in real-time</span></li>
+              <li><span class="note-dot"></span><span>Quick answers to your questions with faster response times</span></li>
+              <li><span class="note-dot"></span><span>Review Terms &amp; Agreements in the dedicated Store Terms channel</span></li>
+            </ul>
+
+            <a class="btn btn-primary" href="https://discord.gg/JPTUPg9N9z" target="_blank" rel="noopener">
+              <ion-icon name="logo-discord"></ion-icon>
+              <span>Join Discord</span>
+            </a>
+          </aside>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!--
+    - #FOOTER
+  -->
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <span class="brand-name">XRX<span class="brand-dot">.</span>SCRIPTS</span>
+      </div>
+
+      <ul class="footer-socials">
+        <li><a href="https://www.youtube.com/@xrxscripts" aria-label="YouTube" target="_blank" rel="noopener"><ion-icon name="logo-youtube"></ion-icon></a></li>
+        <li><a href="https://xrx-script.tebex.io" aria-label="Tebex store" target="_blank" rel="noopener"><ion-icon name="storefront-outline"></ion-icon></a></li>
+        <li><a href="https://discord.gg/JPTUPg9N9z" aria-label="Discord" target="_blank" rel="noopener"><ion-icon name="logo-discord"></ion-icon></a></li>
+        <li><a href="https://github.com/xrxrich" aria-label="GitHub" target="_blank" rel="noopener"><ion-icon name="logo-github"></ion-icon></a></li>
+      </ul>
+
+      <p class="footer-copy">© <span data-year>2026</span> XRX-SCRIPTS. All rights reserved.</p>
+
+    </div>
+  </footer>
+
+  <!--
+    - #BACK TO TOP
+  -->
+  <button class="to-top" data-to-top type="button" aria-label="Back to top">
+    <svg class="to-top-ring" viewBox="0 0 40 40" aria-hidden="true">
+      <circle class="to-top-ring-track" cx="20" cy="20" r="18"></circle>
+      <circle class="to-top-ring-progress" cx="20" cy="20" r="18" data-to-top-ring></circle>
+    </svg>
+    <ion-icon name="arrow-up-outline"></ion-icon>
+  </button>
+
+  <!--
+    - #TOAST
+  -->
+  <div class="toast" data-toast role="status" aria-live="polite"></div>
+
+  <!--
+    - #PROJECT MODAL
+  -->
+
+  <div class="project-modal" data-project-modal aria-hidden="true">
+    <div class="project-modal-overlay" data-project-modal-overlay></div>
+
+    <div class="project-modal-content" role="dialog" aria-modal="true" aria-label="Project details">
+      <button class="project-modal-close" data-project-modal-close aria-label="Close project details">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+
+      <figure class="project-modal-image">
+        <img data-project-modal-img src="./assets/images/project-1.jpg" alt="" loading="eager" decoding="async">
+      </figure>
+
+      <div class="project-modal-body">
+        <h3 class="project-modal-title" data-project-modal-title></h3>
+        <p class="project-modal-category" data-project-modal-category></p>
+        <p class="project-modal-description" data-project-modal-description></p>
+      </div>
+    </div>
+  </div>
+
+  <!--
+    - custom js link
+  -->
+
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>
